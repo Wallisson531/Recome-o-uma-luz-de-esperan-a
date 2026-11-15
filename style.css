@@ -74,6 +74,7 @@ p {
 
 a {
     color: var(--primaria);
+    text-decoration: none;
 }
 
 :focus-visible {
@@ -97,7 +98,7 @@ a {
     width: min(100% - 2rem, 780px);
 }
 
-/*Aqui esta tudo que involve no desing dos botão*/
+/*Aqui esta tudo que involve no desing dos botão e os card do projeto*/
 .botao {
     display: inline-flex;
     align-items: center;
@@ -142,4 +143,223 @@ a {
     color: var(--primaria-escura); 
     box-shadow: none; 
 }
+
+.botao--perigo {
+    background-color: var(--perigo);
+    border-color: var(--perigo);
+}
+
+.botao--perigo:hover {
+    background-color: #a61f1f;
+    border-color: red;
+}
+
+.botao--pequeno {
+    min-height: 2.2rem;
+    padding: .25rem;
+    font-size: .85rem;
+}
+
+.flutuante {
+    position: fixed;
+    right: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+    z-index: 30;
+    box-shadow: var(--sombra-forte);
+}
+
+.grid {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.grid--2 {
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+}
+
+.grid--3 {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.cartao {
+    background-color: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    padding: 1.5rem;
+    box-shadow: var(--sombra);
+}
+
+.cartao p:last-child {
+    margin-bottom: 0px;
+}
+
+.status {
+    margin: .5rem;
+    font-size: .9rem;
+    color: var(--suave);
+}
+
+.status--erro {
+    color: var(--perigo);
+}
+
+.status--ok {
+    color: var(--esperanca);
+    font-weight: 600;
+}
+
+.aviso {
+    margin: 1.5rem;
+    font-size: .8rem;
+    color: var(--suave);
+}
+
+/*Formularios*/
+.formulario {
+    display: grid;
+    gap: 1rem;
+}
+
+label {
+    display: grid;
+    gap: .35rem;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    min-height: 3rem;
+    padding: .7rem  1rem;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    background-color: var(--superficie);
+    color: var(--texto);
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 400;
+    transition: border-color .2s box-shadow 0 0 0 4px var(--primaria-clara);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primaria);
+    box-shadow: 0 0 0 4px var(--primaria-clara);
+}
+
+/* Configuração do MENU do site*/
+.barra-topo {
+    padding: .5rem;
+    background: var(--primaria-escura);
+    color: white;
+    font-size: .85rem;
+}
+
+.barra-topo__conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+}
+
+.barra-topo__ferramenta {
+    display: flex;
+    gap: 3rem;
+}
+
+.botao-barra {
+    min-height: 2rem;
+    padding: 0 .7rem;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 8px;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-size: .8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 255, 255, .92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--borda);
+}
+
+.cabecalho__conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 4.5rem;
+}
+
+/*CONFIGURAÇÂO DA NOME DO SITE QUE E A LOGO*/
+.logo {
+    display: grid;
+    text-decoration: none;
+    line-height: 1.1;
+}
+
+.logo__nome {
+    font-family: var(--fonte-titulo);
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--primaria-escura);
+}
+
+.logo__legenda {
+    font-size: .72rem;
+    letter-spacing: .06rem;
+    text-transform: uppercase;
+    color: var(--suave);
+}
+
+.menu-botao {
+    min-height: 2.6rem;
+    padding: 0 1.1rem;
+    border: 1px solid var(--primaria);
+    border-radius: 999px;
+    background-color: transparent;
+    color: var(--primaria);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: .5rem 1rem 1rem;
+    background-color: var(--superficie);
+    border-bottom: 1px solid var(--borda);
+    box-shadow: var(--sombra-forte);
+}
+
+.menu.aberto {
+    display: flex;
+}
+
+.menu a {
+    padding: .8rem .5rem;
+    border-radius: 12px;
+    color: var(--texto);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: var(--primaria-clara);
+    color: var(--primaria);
+}
+
+
+
 
